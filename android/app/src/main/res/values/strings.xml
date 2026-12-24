@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Own AI</string>
+    <string name="accessibility_service_label">Own AI Allowed App Helper</string>
+    <string name="accessibility_service_description">Optional helper for user-allowed non-banking apps such as YouTube playback controls. Banking, UPI, wallet apps and OTP/PIN screens are permanently blocked.</string>
+    <string name="notification_listener_label">Own AI Media Session Bridge</string>
+</resources>
